@@ -1,7 +1,6 @@
 
 #!/bin/bash
-
-# Author: Your Name
+# Author: Aarohi
 # Project: Developer Ecosystem Portfolio
 
 echo "=================================="

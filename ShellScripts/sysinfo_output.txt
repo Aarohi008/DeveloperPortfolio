@@ -3,7 +3,7 @@
 ==================================
 Name: Aarohi
 Roll Number: 2601722006
-Date: Fri Dec  4 13:12:28 UTC 2026
+Date: Fri Dec  4 15:59:36 UTC 2026
 
 CPU INFORMATION
 CPU Model:
@@ -13,12 +13,12 @@ CPU(s):                                  8
 
 MEMORY INFORMATION
 Total RAM: 7.6Gi
-Used RAM: 540Mi
+Used RAM: 526Mi
 
 TOP 3 CPU PROCESSES
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root          92  0.1  0.1  34772 11960 ?        Ss   11:51   0:06 /usr/lib/systemd/systemd-udevd
-aarohi_+    2999  0.0  0.0   6268  5532 pts/7    Ss   13:11   0:00 -bash
-root           1  0.0  0.1  24544 15804 ?        Ss   11:51   0:03 /sbin/init
+aarohi_+    5388  200  0.0   7160  4368 pts/0    R+   15:59   0:00 ps aux --sort=-%cpu
+aarohi_+    5377  9.0  0.0   6268  3772 pts/0    S+   15:59   0:00 -bash
+aarohi_+    5378  9.0  0.0  16112  7464 pts/0    S+   15:59   0:00 tee ShellScripts/sysinfo_output.txt
 
 Report generated successfully.

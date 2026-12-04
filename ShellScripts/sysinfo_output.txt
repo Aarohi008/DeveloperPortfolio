@@ -1,0 +1,24 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Name: Aarohi
+Roll Number: 2601722006
+Date: Fri Dec  4 12:48:58 UTC 2026
+
+CPU INFORMATION
+CPU Model:
+Model name:                              Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz
+CPU Cores:
+CPU(s):                                  8
+
+MEMORY INFORMATION
+Total RAM: 7.6Gi
+Used RAM: 508Mi
+
+TOP 3 CPU PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+aarohi_+    2182 20.0  0.0   6268  3776 pts/4    S+   12:48   0:00 -bash
+aarohi_+    2111  0.1  0.0   6268  5544 pts/4    Ss   12:48   0:00 -bash
+root          92  0.1  0.1  34772 11960 ?        Ss   11:51   0:05 /usr/lib/systemd/systemd-udevd
+
+Report generated successfully.
